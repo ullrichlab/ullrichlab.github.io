@@ -8,17 +8,23 @@ format:
 # Contact
 
 ---
-
 <p style="color: #061d4e; font-size:150%">ADDRESS</p>
 <a style="color: #061d4e; font-size:110%">Ullrich Lab</a>
 \
-Laboratory for Experimental Immunology & Cell Therapy\
-Department of Pediatrics, Goethe University\
-Theodor-Stern-Kai 7\
-Building 32 E, 2nd Floor\
-60590 Frankfurt am Main
+Personalized Immune Cell Therapy (PICT)\
+Institute for Transfusion Medicine and Gene Therapy (ITG)\
+Hugstetter Str. 55\
+79106 Freiburg im Breisgau\
 
-<img src="../img/johanna_quandt_zentrum_crop.jpg" alt="Johanna Quandt Zentrum" style="width:100%">
+<p style="color: #061d4e; font-size:150%">VISITING ADDRESS</p>
+<a style="color: #061d4e; font-size:110%">Ullrich Lab</a>
+\
+Personalized Immune Cell Therapy (PICT)\
+Georges-Köhler-Allee 304\
+1. Floor\
+79110 Freiburg im Breisgau\
+
+<img src="../img/UniklinikFreiburg.jpg" alt="Johanna Quandt Zentrum" style="width:100%">
 
 
 :::: {.columns}
@@ -29,6 +35,7 @@ Building 32 E, 2nd Floor\
 
 <p style="color: #061d4e; font-size:110%">Prof. Dr. med. Evelyn Ullrich</p>
 <img class="img-round" src="../img/Ullrich_2020.jpg" alt="Avatar" style="width: 30%;" id="hp">
+
 <p style="color: #061d4e; font-size:90%">University Professorship - Chair of Personalized Immune Cell Therapy (PICT)</p>
 <p style="color: #061d4e; font-size:90%">Head of Research & Development at the Institute for Transfusion Medicine and Gene Therapy at the Universiy Medical Center Freiburg</p>
 <p style="color: #061d4e; font-size:90%">Additional certification Immunology Specialist / Immunologist DGfI</p>
