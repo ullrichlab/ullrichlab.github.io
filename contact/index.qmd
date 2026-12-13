@@ -21,7 +21,7 @@ Hugstetter Str. 55\
 \
 Personalized Immune Cell Therapy (PICT)\
 Georges-Köhler-Allee 304\
-1st Floor\
+1. Floor\
 79110 Freiburg im Breisgau\
 
 <img src="../img/UniklinikFreiburg.jpg" alt="Johanna Quandt Zentrum" style="width:100%">
