@@ -14,9 +14,10 @@ format:
 <!-- Makes image and image caption a bit broader than the usual web page -->
 :::{.column-body-outset}
 
-<img src="../img/ullrich_team.jpg" alt="Avatar" style="width:100%">
+<img src="../img/Team_2026_GK304.jpeg" alt="Avatar" style="width:100%">
 
-<p font-size:90%">f.l.t.r.: Philipp Wendel, Nawid Albinger, Jan Habermann, Tobias Bexte, Lisa Marie Reindl, Evelyn Ullrich, Julia Campe, Franziska Ganß, Alina Moter, Thorsten Diegisser, Katja Stein, Fenja Gierschek, Alice Born, Elisa Dollberg (2022).</p>
-<p font-size:90%">Not on the photo (in alphabetical order): Leon Buchinger, Janne Hauck, Lennart Krähl, Lida Jalili, Sophia Thul.</p>
+<p font-size:90%">f.l.t.r.: Evelyn Ullrich, Kuan-Yu Lai, Antje Ask, Sadie Klein, Pia Kluge, Alina Moter, Lea Knapp, Janika Sosat, Gianluca Vogelhuber, Maren Prüfer, Valentina Marchesin (2026).</p>
+<p font-size:90%">Not on the photo (in alphabetical order): Thorsten Diegisser, Katharina Fischer, Avani Sapre.</p>
+<p font-size:90%">Former lab members (in alphabetical order): Nawid Albinger, Tobias Bexte, Alice Born, Leon Buchinger, Julia Campe, Elisa Dollberg, Franziska Ganß, Fenja Gierschek, Jan Habermann, Janne Hauck, Lida Jalil, Lennart Krähl, Lisa Marie Reindl, Katja Stein, Sophia Thul, Philipp Wendel.</p>
 
 :::
